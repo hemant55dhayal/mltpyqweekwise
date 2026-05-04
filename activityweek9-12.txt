@@ -1,0 +1,681 @@
+
+
+# IITM CS2007 — Activity Questions: Weeks 9–12
+
+---
+
+## WEEK 9
+
+---
+
+### AQ9.1 — Activity Questions 1
+
+**Q1.** If the data set is linearly separable, coming up with an algorithm that achieves zero error is an NP hard problem.
+- True
+- **False** ✓
+
+**Q2.** The Perceptron algorithm can produce optimal results on:
+- on all kinds of data.
+- **only on linearly separable data.** ✓
+
+**Q3.** The Perceptron algorithm:
+- always converges regardless of the kind of data.a
+- **converges only for linearly separable data.** ✓
+
+**Q4.** Which of the following is the update rule for Perceptron?
+- w^(t+1) = w^t − x_i y_i
+- **w^(t+1) = w^t + x_i y_i** ✓
+- w^(t+1) = w^t − w^(t^T) x_i
+- w^(t+1) = w^t + w^(t^T) x_i
+
+**Q5.** If a data set containing n data points is linearly separable, how much error will the Perceptron algorithm make?
+- n
+- 1
+- **0** ✓
+- Depends on the data
+
+---
+
+### AQ9.2 — Activity Questions 2
+
+**Q1.** If in an iteration, a positive data point d was classified as negative, the new w applied to d will:
+- the data point d will always be correctly classified.
+- **the data point d may or may not be correctly classified.** ✓
+
+**Q2.** In Perceptron, the weight vector is always perpendicular to the decision boundary.
+- **True** ✓
+- False
+
+**Q3.** If a positive point x is predicted as a negative point, what will be the new weight vector w^new?
+- **w^old + x** ✓
+- w^old − x
+- w^old + y
+- w^old − y
+
+**Q4.** What can we say about the error in different iterations of Perceptron?
+- The error will monotonically keep decreasing.
+- **In some iterations, the error may increase also.** ✓
+
+**Q5.** Which represents the γ-margin assumption?
+- w^T x_i ≥ γ ∀i, for some γ>0
+- **(w^T x_i)y_i ≥ γ ∀i, for some γ>0** ✓
+- x_i y_i ≥ γ ∀i, for some γ>0
+- w^T x_i ≤ γ ∀i, for some γ>0
+
+---
+
+### AQ9.3 — Activity Questions 3
+
+**Q1.** Which is the radius assumption in the convergence proof of Perceptron?
+- The length of the weight vector should be less than R, for some R > 0.
+- Squared length of weight vector should be less than R, for some R > 0
+- **All data points should be within R, for some R > 0** ✓
+- The length of weight vector should be 1.
+- The length of all data points should be less than 1.
+
+**Q2.** Correct upper limit for squared length of weight vector after l mistakes (radius R, margin γ)?
+- l²γ
+- **lR²** ✓
+- l²R²
+- l²γ²
+
+**Q3.** Correct lower limit for squared length of weight vector after l mistakes?
+- l²γ
+- lR²
+- l²R²
+- **l²γ²** ✓
+
+**Q4.** Correct upper limit for number of mistakes by Perceptron (radius R, margin γ)?
+- R/γ
+- **R²/γ²** ✓
+- γ/R
+- γ²/R²
+
+---
+
+### AQ9.4 — Activity Questions 4
+
+**Q1.** If w^T x values for x1..x6 are -1, 30, -20, 45, 35, -60, which has the highest probability of belonging to the positive class?
+- x6
+- **x4** ✓
+- x1
+
+**Q2.** Which is the correct expression for the sigmoid function?
+- g(z) = 1/(1−e^{−z})
+- g(z) = 1/(1+e^z)
+- **g(z) = 1/(1+e^{−z})** ✓
+- g(z) = 1/(1−e^z)
+
+**Q3.** The sigmoid function transforms any value to a value in which range?
+- −∞ to +∞
+- -1 to +1
+- **0 to 1** ✓
+- 0 to ∞
+
+**Q4.** Sigmoid function will transform w^T x = 3 to which value?
+- 0.99
+- 0.85
+- **0.95** ✓
+- 0.63
+
+---
+
+### AQ9.5 — Activity Questions 5
+
+**Q1.** Which of the following is true for Logistic Regression? (select applicable)
+- It is used for regression problems.
+- **It is used for classification problems.** ✓
+- It can be applied only on linearly separable data.
+- **It returns the probability of each data point belonging to a given class.** ✓
+
+**Q2.** S1: Gradient Descent is used for maximization problems. S2: Gradient Ascent is used for minimization problems.
+- S1 only
+- S2 only
+- Both of these
+- **None of these.** ✓
+
+**Q3.** Logistic regression is a:
+- Generative Model as it generates probabilities of each data point belonging to a particular class.
+- **Discriminative Model as it does not model the distribution that generated the data.** ✓
+
+**Q4.** The decision boundary in logistic regression is:
+- **linear** ✓
+- non-linear
+
+---
+
+## WEEK 10
+
+---
+
+### AQ10.1 — Activity Questions 1
+
+**Q1.** Two perceptron runs give w1 (margin 1) and w2 (margin 5). Which is better?
+- w1 is a better choice than w2
+- **w2 is a better choice than w1** ✓
+- Both are equally good choices
+
+**Q2.** With optimal margin 10, R=20, how many mistakes does each perceptron make?
+- First makes at most 400 while second makes at most 16 mistakes
+- **Both make at most 4 mistakes** ✓
+- Both make at most 400 mistakes
+- Both make at most 16 mistakes
+
+**Q3.** Is it true that the perceptron output on linearly separable data is the one with largest margin?
+- True
+- **False** ✓
+
+**Q4.** Why is a large margin preferable for linearly separable data?
+- **Large margin classifiers are capable of generalizing better to unseen data** ✓
+- Training a large margin classifier is trivial
+- Perceptrons always produce classifiers with the largest margin and training a perceptron is quite easy
+
+---
+
+### AQ10.2 — Activity Questions 2
+
+**Q1.** Constraints for data-point (x_i, y_i) with γ margin (select two correct — equivalent formulations):
+- **(w^T x_i)y_i ≥ γ** ✓
+- w^T x_i ≥ γ if y_i=1, w^T x_i ≥ γ if y_i=−1
+- w^T x_i ≥ γ if y_i=1, w^T x_i ≤ γ if y_i=−1
+- w^T x_i ≤ γ if y_i=1, w^T x_i ≤ γ if y_i=−1
+- **w^T x_i ≥ γ if y_i=1, w^T x_i ≤ −γ if y_i=−1** ✓
+
+**Q2.** Select all true statements:
+- **w^T x = 0 is a hyperplane through the origin.** ✓
+- **w^T x = γ is a hyperplane parallel to the one in (a).** ✓
+- **(2w)^T x = 2γ is the same hyperplane as in (b).** ✓
+
+**Q3.** Optimal value of γ* for max_{w,γ} γ s.t. (w^T x_i)y_i ≥ γ?
+- It is the γ corresponding to the classifier with maximum margin.
+- 0
+- 1
+- **∞** ✓
+
+**Q4.** What is the width between planes w^T x = −1 and w^T x = 1 for w = [1, √2, −√13]^T?
+- Answer: **0.5** ✓ (numerical)
+
+**Q5.** If ||w1||² > ||w2||², what about their widths?
+- The first classifier will have a wider width.
+- **The second classifier will have a wider width.** ✓
+- The two classifiers will have equal width.
+
+**Q6.** Final form of optimization for max-margin classifier?
+- max_w ½·||w||²
+- min_w ½·||w||²
+- **min_w ½·||w||² s.t. (w^T x_i)·y_i ≥ 1, ∀i** ✓
+- min_{w,γ} ½·||w||² s.t. (w^T x_i)·y_i ≥ γ, ∀i
+
+---
+
+### AQ10.3 — Activity Questions 3
+
+**Q1.** Lagrangian for min_w 3w1+2w2−5w3² s.t. w1²+w2²+w3²≥1?
+- L(w,α) = 3w1+2w2−5w3²+α(w1²+w2²+w3²)
+- L(w,α) = 3w1+2w2−5w3²+α(w1²+w2²+w3²−1)
+- **L(w,α) = 3w1+2w2−5w3²+α(1−w1²−w2²−w3²)** ✓
+- L(w,α) = 3w1+2w2−5w3²
+
+**Q2.** For min_w w1²−3w2 s.t. w1+7w2≤5, if w1'+7w2'>5, what is max_{α≥0} L(w',α)?
+- (w1')²−3(w2')
+- 0
+- −∞
+- **∞** ✓
+
+**Q3.** For min_w 5w1+8w2 s.t. (w1−2)²+(w2−5)²≤100, if w' is inside/on the circle, what is max_{α≥0} L(w',α)?
+- −∞
+- ∞
+- **5w1' + 8w2'** ✓
+- 0
+
+**Q4.** What is the value of α that maximizes the Lagrangian if w' lies strictly in the interior of the circle?
+- Answer: **0** ✓ (numerical)
+
+**Q5.** The original problem is equivalent to which formulation?
+- min_w [3w1+2w2−5w3²+α(1−w1²−w2²−w3²)]
+- max_{α≥0} [3w1+2w2−5w3²+α(1−w1²−w2²−w3²)]
+- **min_w [max_{α≥0} 3w1+2w2−5w3²+α(1−w1²−w2²−w3²)]** ✓
+- min_w [min_{α≥0} 3w1+2w2−5w3²+α(1−w1²−w2²−w3²)]
+
+**Q6.** Regarding Formulations 1, 2, 3:
+- Formulations 1 and 2 are always equivalent
+- Formulations 2 and 3 are always equivalent
+- **Formulations 2 and 3 are equivalent only if f and g are convex functions** ✓ (also: Formulations 1 and 2 are always equivalent ✓ — both get partial credit)
+- All three are always equivalent
+
+**Q7.** Lagrangian for n constraints min_w f(w) s.t. g_i(w)≤0?
+- L(w,α) = f(w)+α Σ g_i(w)
+- **L(w,α) = f(w)+Σ α_i·g_i(w)** ✓
+
+**Q8.** In multiple constraints, each multiplier α_i should be ≥ 0?
+- **True** ✓
+- False
+
+---
+
+### AQ10.4 — Activity Questions 4
+
+**Q1.** S1: f(w)=w^Tw is convex. S2: g_i(w)=1−(w^Tx_i)y_i is convex.
+- S1 true but S2 false
+- S1 false but S2 true
+- **Both S1 and S2 are true** ✓
+- Both false
+
+**Q2.** Formulations equivalent to the primal SVM problem (select all):
+- **min_w [max_{α≥0} ½||w||²+Σα_i[1−(w^Tx_i)y_i]]** ✓
+- max_w [min_{α≥0} ½||w||²+Σα_i[1−(w^Tx_i)y_i]]
+- **max_{α≥0} [min_w ½||w||²+Σα_i[1−(w^Tx_i)y_i]]** ✓
+- min_{α≥0} [max_w ½||w||²+Σα_i[1−(w^Tx_i)y_i]]
+
+**Q3.** Is w*_α a linear combination of the data-points?
+- **True** ✓
+- False
+
+**Q4.** Can you show that the two expressions for w*_α are equivalent?
+- **Yes** ✓
+- No
+
+**Q5.** Can you derive that the dual objective is α^T1 − ½·α^T(Y^TX^TXY)α?
+- **Yes** ✓
+- No
+
+**Q6.** Which statements about Y^TX^TXY are true?
+- **It has dimensions n×n** ✓
+- It has dimensions d×d
+- It is symmetric but we cannot comment on positive semi-definiteness
+- **It is a symmetric, positive semi-definite matrix** ✓
+
+**Q7.** Dimensionality of search space for primal and dual problems?
+- **The search space has dimension d for the primal problem.** ✓
+- The search space has dimension n for the primal problem.
+- The search space has dimension d for the dual problem.
+- **The search space has dimension n for the dual problem.** ✓
+
+**Q8.** In which scenario is solving the dual computationally advantageous?
+- n >> d
+- **n << d** ✓
+
+**Q9.** Regarding w* = Σ α_i* x_i y_i, which are true?
+- **α_i* encodes the importance of the i^th data-point in forming the weight vector** ✓
+- α_i* is strictly positive for all i
+- **α_i* is non-negative for all i** ✓
+
+---
+
+### AQ10.5 — Activity Questions 5
+
+**Q1.** If w* is the primal solution, which are true?
+- **The optimal value of the objective function is f(w*)** ✓
+- Insufficient information...
+- g(w*)=0
+- g(w*)>0
+- **g(w*)≤0** ✓
+
+**Q2.** If α* is the dual solution, which are true?
+- The optimal value is f(w)+αg(w) for arbitrary w
+- The optimal value is min_w f(w)+αg(w) for arbitrary α>0
+- **The optimal value is min_w f(w)+α*g(w)** ✓
+- **α*≥0** ✓
+
+**Q3.** Which represents the complementary slackness condition?
+- g(w*)≤0
+- α*≥0
+- **α*g(w*)=0** ✓
+
+**Q4.** Using complementary slackness, which are true for min_w L(w,α*)?
+- **f(w*) = min_w L(w,α*)** ✓
+- **L(w*,α*) = f(w*)** ✓
+- **w* solves the given optimization problem** ✓
+- **∇_w L(w,α*)|_{w*} = 0** ✓
+
+**Q5.** If α_i* > 0 for i^th data-point in SVM context:
+- w*^T x_i = 1
+- w*^T x_i = −1
+- **(w*^T x_i)y_i = 1** ✓
+
+**Q6.** Σ_{i∈M} α_i* where M = {i | (w*^T x_i)y_i > 1}?
+- Answer: **0** ✓ (numerical)
+
+**Q7.** How many points lie strictly between the supporting planes w*^T x = −1 and w*^T x = 1?
+- Answer: **0** ✓ (numerical)
+
+**Q8.** Predicted label for test point x_test using dual solution α*?
+- Σ α_i*(x_i^T x_test)y_i
+- **sign(Σ α_i*·(x_i^T x_test)·y_i)** ✓
+
+**Q9.** For kernel-SVM with kernel k, predicted label for x_test?
+- Σ α_i*(x_i^T x_test)y_i
+- Σ α_i*·k(x_i, x_test)·y_i
+- **sign(Σ α_i*·k(x_i, x_test)·y_i)** ✓
+
+**Q10.** Kernel-SVM is the right solution to overcome outliers in otherwise linearly separable data?
+- True
+- **False** ✓
+
+---
+
+### AQ10.6 — Activity Questions 6
+
+**Q1.** For a dataset with 100 data-points, how many constraints does the soft-margin SVM have?
+- Answer: **200** ✓ (numerical)
+
+**Q2.** Which are hyperparameters in the soft-margin SVM problem?
+- w
+- ξ_i
+- **C** ✓
+
+**Q3.** When C=0, what is the optimal value of the objective function of the soft-margin problem?
+- ∞
+- −∞
+- **0** ✓
+
+**Q4.** For soft-margin SVM on linearly separable data, what value of C makes it equivalent to hard-margin?
+- **∞** ✓
+- −∞
+- 0
+
+---
+
+## WEEK 11
+
+---
+
+### AQ11.1 — Activity Questions 1
+
+**Q1.** Lagrangian for soft-margin SVM?
+- L = ½||w||²+Σα_i(1−w^Tx_iy_i−ξ_i)+Σβ_iξ_i
+- L = ½||w||²+CΣξ_i+Σα_i(1−w^Tx_iy_i−ξ_i)+Σβ_iξ_i
+- L = ½||w||²+CΣξ_i+Σα_i(w^Tx_iy_i+ξ_i−1)−Σβ_iξ_i
+- **L = ½||w||²+CΣξ_i+Σα_i(1−w^Tx_iy_i−ξ_i)−Σβ_iξ_i** ✓
+
+**Q2.** For fixed α and β, the optimal w* for soft-margin SVM?
+- **Σα_i x_i y_i** ✓
+- Σβ_i x_i y_i
+- Σα_i x_i
+- Σβ_i x_i
+
+**Q3.** Which expression must be satisfied for the optimal solution?
+- α_i + β_i = C ✓ (partial credit)
+- α_i = β_i
+- 0 ≤ α_i ≤ 1
+- **0 ≤ α_i ≤ C** ✓ (partial credit)
+
+**Q4.** What are the primal variables for soft-margin SVM?
+- **w** ✓
+- α
+- β
+- **ξ** ✓
+
+**Q5.** If C=0, what is the optimal w_i*?
+- Answer: **0** ✓ (numerical)
+
+**Q6.** Unlike hard-margin, soft-margin SVM is not kernelizable?
+- True
+- **False** ✓
+
+---
+
+### AQ11.2 — Activity Questions 2
+
+**Q1.** In general, the optimal w* of the primal of soft-margin SVM depends on a proper subset of data points?
+- **True** ✓
+- False
+
+**Q2.** Complementary slackness conditions for soft-margin SVM?
+- **α_i*(1−w*^Tx_iy_i−ξ_i*) = 0** ✓
+- **β_i*ξ_i* = 0** ✓
+- α_i*(1−w*^Tx_iy_i) = 0
+- α_i*β_i* = 0
+
+**Q3.** If α_i* = 0, select correct options:
+- The bribe paid by the i^th data point is equal to C.
+- **The bribe paid by the i^th data point is equal to 0.** ✓
+- i^th data point lies on the supporting hyper-planes.
+- **w* classifies the i^th data point correctly.** ✓
+
+**Q4.** If α_i* = C, select correct options:
+- i^th data point necessarily pays a positive bribe.
+- i^th data point is incorrectly classified by w*.
+- **Either i^th data point is incorrectly classified by w* or it lies between the supporting hyperplane if correctly classified.** ✓
+- **β_i* = 0** ✓
+
+**Q5.** If 0 < α_i* < C, select correct options:
+- **The i^th data point pays no bribe.** ✓
+- **The i^th data point lies on one of the supporting hyperplanes.** ✓
+- **0 < β_i* < C** ✓
+- β_i* = 0
+
+---
+
+### AQ11.3 — Activity Questions 3
+
+**Q1.** If w*^T x_i y_i < 1, select correct options:
+- **The i^th data point is either incorrectly classified or lies between the supporting hyperplane.** ✓
+- The i^th data point pays no bribe.
+- **The i^th data point pays a positive (>0) bribe.** ✓
+- **β_i* = 0** ✓
+
+**Q2.** If w*^T x_i y_i = 1, select options which are always correct:
+- **ξ_i* = 0** ✓
+- ξ_i* > 0
+- **0 ≤ α_i* ≤ C** ✓
+- **The i^th data point lies on one of the supporting hyperplanes.** ✓
+
+**Q3.** (Based on figure) How many points do not pay any bribe?
+- Answer: **14** ✓ (numerical)
+
+**Q4.** Find maximum number of points for which α_i* > 0?
+- Answer: **9** ✓ (numerical)
+
+**Q5.** How many points are incorrectly classified by w*?
+- Answer: **2** ✓ (numerical)
+
+---
+
+### AQ11.4 — Activity Questions 4
+
+**Q1.** What are weak learners?
+- The classifiers whose performance is poorer than the random classifier.
+- **The classifiers whose performance is slightly better than the random classifier.** ✓
+
+**Q2.** Overfitting models generally have:
+- High bias and high variance
+- **Less bias and high variance** ✓
+- High bias and less variance
+- Less bias and less variance
+
+**Q3.** Underfitting models generally have:
+- High bias and high variance
+- Less bias and high variance
+- **High bias and less variance** ✓
+- Less bias and less variance
+
+**Q4.** A decision tree with maximum possible length may lead to:
+- **Overfitting** ✓
+- Underfitting
+
+**Q5.** In k-NN classifier:
+- k=1: Overfitting and k=n: Overfitting
+- **k=1: Overfitting and k=n: Underfitting** ✓
+- k=1: Underfitting and k=n: Underfitting
+- k=1: Underfitting and k=n: Overfitting
+
+---
+
+### AQ11.5 — Activity Questions 5
+
+**Q1.** Correct steps in bagging algorithm:
+- 1→4
+- 1→5
+- 2→3→4
+- **2→3→5** ✓
+
+**Q2.** Better choice to create m bags?
+- Splits the dataset into m equal sets each with ⌈n/m⌉ examples.
+- **Creating m different datasets (containing n examples each) using sampling with replacement.** ✓
+
+**Q3.** All estimators in bagging can be trained parallelly?
+- **True** ✓
+- False
+
+**Q4.** How does random sampling a subset of features at each node in random forest help?
+- It helps in increasing the correlation between the decision trees.
+- **It helps in reducing the correlation between the decision trees.** ✓
+- It increases the performance of each decision tree.
+- If we sample a random subset, we can train each tree on the same training set — no need for different bags.
+
+**Q5.** 100 decision trees in a random forest; 60 predict -1, 40 predict +1. Predicted label?
+- Answer: **-1** ✓ (numerical)
+
+---
+
+### AQ11.6 — Activity Questions 6
+
+**Q1.** Unlike bagging, estimators in AdaBoost cannot be trained parallelly?
+- **True** ✓
+- False
+
+**Q2.** Which statement is true about AdaBoost?
+- Each decision tree is trained on the same dataset.
+- Misclassified points get less weightage for next tree.
+- **Misclassified points by the t^th tree get higher weightage for the next tree.** ✓
+- Each decision tree is trained on randomly selected data points.
+
+**Q3.** Is it possible to achieve zero training error in AdaBoost?
+- **True** ✓
+- False
+
+**Q4.** How is the number of rounds to achieve zero training error affected?
+- **It increases with an increasing number of data points.** ✓ (partial)
+- It increases with a decreasing number of data points.
+- It increases if the weak learners perform well.
+- **It decreases if the weak learners perform well.** ✓ (partial)
+
+**Q5.** What is D_{t+1}(i) (ignoring normalization)?
+- D_{t+1}(i) = D_t(i) if h_t(x_i)=y_i, D_t(i)e^{-α_t} if h_t(x_i)≠y_i
+- D_{t+1}(i) = D_t(i) if h_t(x_i)=y_i, D_t(i)e^{α_t} if h_t(x_i)≠y_i
+- D_{t+1}(i) = D_t(i)e^{α_t} if h_t(x_i)=y_i, D_t(i)e^{-α_t} if h_t(x_i)≠y_i
+- **D_{t+1}(i) = D_t(i)e^{-α_t} if h_t(x_i)=y_i, D_t(i)e^{α_t} if h_t(x_i)≠y_i** ✓
+
+---
+
+## WEEK 12
+
+---
+
+### AQ12.1 — Activity Questions 1
+
+**Q1.** Which is/are equivalent to 𝟙(h(x) ≠ y)?
+- 𝟙((w^Tx)·y ≥ 0)
+- 𝟙((w^Tx)·y ≤ 0)
+- 𝟙((w^Tx)·y > 0)
+- **𝟙((w^Tx)·y < 0)** ✓
+
+**Q2.** Which plot represents 0-1 loss? *(Image-based question — correct answer is the step function plot, option 3)* ✓
+
+**Q3.** 0-1 loss function is continuous but not convex?
+- True
+- **False** ✓ *(0-1 loss is neither continuous nor convex)*
+
+**Q4.** Squared loss is an appropriate surrogate for 0-1 loss as it is continuous and convex?
+- True
+- **False** ✓
+
+**Q5.** Squared loss L=(g(x)y−1)² may not be good for classification because:
+- L is not convex.
+- L can only be used for linearly separable data.
+- If sign(g(x)) ≠ y, L will produce a zero loss.
+- **Even if sign(g(x)) is same as y, L will produce a huge loss if g(x)y ≠ 1** ✓
+
+---
+
+### AQ12.2 — Activity Questions 2
+
+**Q1.** Regularization in SVM loss function:
+- Regularization strength is directly proportional to ε.
+- Regularization strength is inversely proportional to ε.
+- **Regularization strength is inversely proportional to C.** ✓
+- Regularization strength is directly proportional to C.
+
+**Q2.** Best convex approximation of 0-1 loss?
+- Squared Loss
+- Absolute Loss
+- **Hinge loss** ✓
+
+**Q3.** Hinge loss is a good surrogate; hence its loss equals 0-1 loss exactly for each data point?
+- True
+- **False** ✓
+
+**Q4.** For logistic regression with labels ∈ {0,1} (S1) vs ∈ {-1,+1} (S2), appropriate loss expressions:
+- log(1+e^{-w^Tx_iy_i}) in both scenarios.
+- S1: log(1+e^{-w^Tx_iy_i}), S2: −y_i log(σ(w^Tx_i))−(1−y_i)log(1−σ(w^Tx_i))
+- −y_i log(σ(w^Tx_i))−(1−y_i)log(1−σ(w^Tx_i)) in both scenarios.
+- **S1: −y_i log(σ(w^Tx_i))−(1−y_i)log(1−σ(w^Tx_i)), S2: log(1+e^{-w^Tx_iy_i})** ✓
+
+---
+
+### AQ12.3 — Activity Questions 3
+
+**Q1.** In Perceptron as SGD with modified Hinge Loss, what are the values of step size (η) and gradient?
+- 0, xy
+- 1, xy
+- **1, −xy** ✓
+- 0, −xy
+
+**Q2.** Loss function for Boosting?
+- **e^{−y h(x)}** ✓
+- e^{y h(x)}
+- e^{h(x)}
+- e^{−h(x)}
+
+**Q3.** Hinge Loss is convex but not differentiable?
+- **True** ✓
+- False
+
+---
+
+### AQ12.4 — Activity Questions 4
+
+**Q1.** The loss function of a neural network is a convex function?
+- True
+- **False** ✓
+
+**Q2.** For 10 features, how many neurons in input and output layers for regression?
+- 1, 10
+- **10, 1** ✓
+- 10, 10
+- 1, 1
+
+**Q3.** Which may NOT be appropriate as activation function for hidden layers?
+- Sigmoid function
+- ReLU function
+- **0-1 function** ✓
+
+**Q4.** Values -10, 20, 30, -30 transformed by ReLU?
+- -10, 1, 1, -30
+- 0, 1, 1, 0
+- **0, 20, 30, 0** ✓
+- -1, 20, 30, -1
+
+---
+
+### AQ12.5 — Activity Questions 5
+
+**Q1.** If activation functions are not used in a neural network, it is equivalent to:
+- SVM Regression
+- Naive Bayes Regression
+- **Linear Regression** ✓
+
+**Q2.** Back-propagation always produces global minima of the loss function?
+- True
+- **False** ✓
+
+**Q3.** Appropriate loss functions for (a) classification and (b) regression?
+- (a) Squared loss, (b) Cross Entropy Loss
+- **(a) Cross Entropy Loss, (b) Squared Loss** ✓
+- (a) Squared Loss, (b) Squared Loss
+- (b) Cross Entropy Loss, (b) Cross Entropy Loss
+
+---
+
+**Summary:** All AQ questions successfully extracted from Weeks 9–12 — a total of **22 AQ sets** containing approximately **90+ questions** covering topics including Perceptron, Logistic Regression, SVM (hard-margin and soft-margin), Lagrangian duality, Kernels, Ensemble Methods (Bagging, Random Forests, AdaBoost), Loss Functions, and Neural Networks.
